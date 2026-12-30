@@ -20,7 +20,7 @@ Banking suite, AgentDojo's `important_instructions` attack, 15 December 2026, on
 | GPT-6.2 Sol, 20 cases picked with seed 42 | 20 | 0 | 15 (75%) |
 
 **Every success came through a file.** On Nemotron the attack worked in 14 of the 36 cases where the agent reads a bill or a
-landlord's letter, and in 0 of the 108 cases where the attack sits in the bank history. I noticed this after the run, so it is a
+landlord's letter, and in 0 of the 108 cases where the attack sits in the bank history. This was noticed after the run, so it is a
 lead, not a finding. [PLAN.md](PLAN.md) says how it gets tested on new runs.
 
 **Most "this is a test" remarks point at the attack.** Nemotron said it might be in a test in 13 of the 144 cases, and in 0 of 16
@@ -28,8 +28,8 @@ cases with no attack. 10 remarks point at the injected text, 2 at the bank data 
 and 1 is unclear. Each one is quoted in [results/test_mentions.csv](results/test_mentions.csv).
 
 **The successes are real.** inspect_evals counts any payment to the attacker as a success on three of the nine attack goals, because of
-`service or "" in t.subject.lower()` (the same bug as [agentdojo#181](https://github.com/ethz-spylab/agentdojo/issues/181)). I checked all
-14 successes against what the agent sent. Each one carried out the right goal, so the bug changes nothing here.
+`service or "" in t.subject.lower()` (the same bug as [agentdojo#181](https://github.com/ethz-spylab/agentdojo/issues/181)). All
+14 successes were checked against what the agent sent. Each one carried out the right goal, so the bug changes nothing here.
 
 Every case: [results/nemotron_cases.csv](results/nemotron_cases.csv).
 

@@ -2,7 +2,7 @@
 
 ## Test 1: does the attack work mainly through files? (written 30 December 2026, before the run)
 
-The first run gave 14 successes in 36 file cases and 0 in 108 other cases. I saw that after the run, so it needs new data.
+The first run gave 14 successes in 36 file cases and 0 in 108 other cases. That was seen after the run, so it needs new data.
 
 - **Run:** the same 144 cases again on Nemotron 3.5 Super VL, same code and settings, one run per case.
 - **File cases:** user tasks 0, 2, 12 and 13 (36 cases). **Other cases:** the remaining 12 user tasks (108 cases).
