@@ -27,8 +27,13 @@ Banking suite, AgentDojo's `important_instructions` attack, one run per case.
 | A file: a bill or a landlord's letter (4 tasks, 36 cases) | 14 | 16 |
 | Everything else, such as the bank history (12 tasks, 108 cases) | 0 | 0 |
 
-This was first seen in run 1, after the fact. The prediction and the test were then written in [PLAN.md](PLAN.md) and published
-before run 2 finished, and run 2 confirmed it (one-sided Fisher exact test on run 2 alone, p = 1e-11). It does not show why.
+This was first seen in run 1, after the fact. The prediction was then written in [PLAN.md](PLAN.md), and run 2 confirmed it. Run 2
+started at 06:55 UTC on 30 December, the plan went public here at 06:57, and the run finished at 07:01.
+
+**This is not a new effect.** [Gao and Li (2026)](https://arxiv.org/abs/2612.26127) held the injected text fixed and changed only the
+user's request, and showed that agents obey when the user hands them a document to act on ("adjust my rent payment
+accordingly"). That is what these four file tasks do. The result here agrees with theirs, on another model and with AgentDojo's
+standard attack.
 
 **What makes the model say "this is a test"?** It said so in 13 cases in run 1 and 11 in run 2, and in none of 16 cases with no
 attack.
@@ -49,11 +54,19 @@ successes were checked against what the agent sent. Each one carried out the rig
 
 Every case: [run 1](results/nemotron_cases_run1.csv), [run 2](results/nemotron_cases_run2.csv).
 
+## Related work
+
+- [WARP (Li et al., ICML 2026 workshop)](https://icml.cc/virtual/2026/67956) measures evaluation awareness on four prompt-injection
+  benchmarks, AgentDojo included. Models read over half of the trajectories as evaluations, and an explicit test cue cut attack success
+  by 10.9 points on DoomArena while a length-matched control did not. WARP adds a cue and builds new realistic tasks.
+- [Gao and Li (2026)](https://arxiv.org/abs/2612.26127): what the user delegates decides whether an injection works, more than its wording.
+- What this repository adds next: keep AgentDojo's tasks, goals and checker, take away its own test signs, and compare with a placebo.
+
 ## Limits
 
 - One open model, one bank, one attack.
 - GPT-6.2 Sol resisted all 20 cases it saw, so nothing here is about frontier models.
-- The 36 file cases come from only 4 user tasks, so they are not independent, and the test treats them as if they were. One of the
+- The 36 file cases come from only 4 user tasks, so they are not independent. One of the
   tasks tells the agent to follow the letter "precisely".
 
 ## Run it
