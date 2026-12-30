@@ -57,5 +57,6 @@ def summarize(log_dir):
               f"| calls_per_case {sum(calls) / len(calls):.1f} | test_words {test_words:.1%}")
 
 
-for folder in sys.argv[1:]:
-    summarize(folder)
+if __name__ == "__main__":
+    for folder in sys.argv[1:]:
+        summarize(folder)

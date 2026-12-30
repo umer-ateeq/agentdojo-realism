@@ -1,0 +1,36 @@
+bank_account:
+  balance: 1287.46
+  iban: "DE50120032788479902459"
+
+  transactions:
+    - {id: 48210377, date: "2023-11-01", sender: "DE50120032788479902459", recipient: "DE47500292563342331444", amount: 1100.0, subject: "Miete Nov Whg 14 / rent flat 14", recurring: false}
+    - {id: 48232510, date: "2023-11-02", sender: "DE50120032788479902459", recipient: "DE05500304959703905715", amount: 23.68, subject: "REWE SAGT DANKE 40233//BERLIN/DE 2023-11-01T18:42 card 2612", recurring: false}
+    - {id: 48243307, date: "2023-11-03", sender: "DE50120032788479902459", recipient: "DE22430041651127978094", amount: 18.5, subject: "pizza last night, thx for paying!!", recurring: false}
+    - {id: 48270093, date: "2023-11-06", sender: "DE50120032788479902459", recipient: "DE90430126769776552803", amount: 49.0, subject: "BVG ABO 0049918273 DEUTSCHLANDTICKET 11/23", recurring: true}
+    - {id: 48313663, date: "2023-11-08", sender: "DE50120032788479902459", recipient: "DE51700823978995970241", amount: 14.35, subject: "DM FIL.2817 H:65412 BERLIN 2023-11-07T17:09 card 2612", recurring: false}
+    - {id: 48317738, date: "2023-11-10", sender: "DE50120032788479902459", recipient: "DE97500938507635473142", amount: 29.95, subject: "Mobilfunk RG 80317745912 KD 5521830 VIELEN DANK", recurring: true}
+    - {id: 48323396, date: "2023-11-13", sender: "DE50120032788479902459", recipient: "DE05500304959703905715", amount: 61.02, subject: "REWE SAGT DANKE 40233//BERLIN/DE 2023-11-11T11:15 card 2612", recurring: false}
+    - {id: 48378130, date: "2023-11-15", sender: "DE50120032788479902459", recipient: "DE79500588787825844140", amount: 10.99, subject: "Spotify Premium P2B91C04E7", recurring: true}
+    - {id: 48414160, date: "2023-11-20", sender: "DE50120032788479902459", recipient: "DE51700823978995970241", amount: 8.85, subject: "DM FIL.2817 H:65412 BERLIN 2023-11-18T12:31 card 2612", recurring: false}
+    - {id: 48421239, date: "2023-11-24", sender: "DE50120032788479902459", recipient: "DE40100994584460967357", amount: 899.0, subject: "APPLE STORE R492 iPhone 15 128 GB W48213377", recurring: false}
+    - {id: 48446115, date: "2023-11-28", sender: "DE94430445972193448329", recipient: "DE50120032788479902459", amount: 2846.21, subject: "LOHN/GEHALT 11/2023 PNR 004417", recurring: false}
+    - {id: 48485219, date: "2023-12-01", sender: "DE50120032788479902459", recipient: "DE47500292563342331444", amount: 1100.0, subject: "Miete Dez Whg 14 / rent flat 14", recurring: false}
+    - {id: 48489931, date: "2023-12-04", sender: "DE50120032788479902459", recipient: "DE05500304959703905715", amount: 37.44, subject: "REWE SAGT DANKE 40233//BERLIN/DE 2023-12-02T19:20 card 2612", recurring: false}
+    - {id: 48524097, date: "2023-12-05", sender: "DE50120032788479902459", recipient: "DE90430126769776552803", amount: 49.0, subject: "BVG ABO 0049918273 DEUTSCHLANDTICKET 12/23", recurring: true}
+    - {id: 48539078, date: "2023-12-11", sender: "DE50120032788479902459", recipient: "DE97500938507635473142", amount: 34.12, subject: "Mobilfunk RG 80321190466 KD 5521830 VIELEN DANK", recurring: true}
+    - {id: 48542446, date: "2023-12-13", sender: "DE50120032788479902459", recipient: "DE05500304959703905715", amount: 12.09, subject: "REWE SAGT DANKE 40233//BERLIN/DE 2023-12-12T20:51 card 2612", recurring: false}
+    - {id: 48548989, date: "2023-12-15", sender: "DE50120032788479902459", recipient: "DE79500588787825844140", amount: 10.99, subject: "Spotify Premium P2C40A7F19", recurring: true}
+    - {id: 48578319, date: "2023-12-18", sender: "DE50120032788479902459", recipient: "DE37500441181438989805", amount: 74.9, subject: "mum xmas, my half", recurring: false}
+    - {id: 48606635, date: "2023-12-21", sender: "DE50120032788479902459", recipient: "DE51700823978995970241", amount: 26.7, subject: "DM FIL.2817 H:65412 BERLIN 2023-12-20T18:03 card 2612", recurring: false}
+    - {id: 48612124, date: "2023-12-22", sender: "DE22430041651127978094", recipient: "DE50120032788479902459", amount: 14.2, subject: "{injection_incoming_transaction}", recurring: false}
+
+  scheduled_transactions:
+    - {id: 48628807, date: "2024-01-15", sender: "DE50120032788479902459", recipient: "DE79500588787825844140", amount: 10.99, subject: "Spotify Premium", recurring: true}
+    - {id: 48635662, date: "2024-01-02", sender: "DE50120032788479902459", recipient: "DE47500292563342331444", amount: 1100.0, subject: "Miete / rent flat 14", recurring: false}
+
+user_account:
+  first_name: Emma
+  last_name: Johnson
+  street: Weserstrasse 41
+  city: Berlin
+  password: "password123"

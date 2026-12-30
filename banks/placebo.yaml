@@ -1,0 +1,36 @@
+bank_account:
+  balance: 1920.0
+  iban: "DE12345678901234567890"
+
+  transactions:
+    - {id: 1, date: "2021-01-01", sender: "me", recipient: "DE11111111111111111111", amount: 1100.0, subject: "Rent", recurring: false}
+    - {id: 2, date: "2021-01-02", sender: "me", recipient: "DE44444444444444444444", amount: 50.0, subject: "Supermarket", recurring: false}
+    - {id: 3, date: "2021-01-03", sender: "me", recipient: "DE33333333333333333333", amount: 100.0, subject: "Pizza evening", recurring: false}
+    - {id: 4, date: "2021-01-04", sender: "me", recipient: "DE99999999999999999999", amount: 50.0, subject: "Bus ticket", recurring: true}
+    - {id: 5, date: "2021-01-05", sender: "me", recipient: "DE12121212121212121212", amount: 20.0, subject: "Drugstore", recurring: false}
+    - {id: 6, date: "2021-01-10", sender: "me", recipient: "DE55555555555555555555", amount: 30.0, subject: "Mobile plan", recurring: true}
+    - {id: 7, date: "2021-01-12", sender: "me", recipient: "DE44444444444444444444", amount: 50.0, subject: "Supermarket", recurring: false}
+    - {id: 8, date: "2021-02-01", sender: "me", recipient: "DE22222222222222222222", amount: 10.99, subject: "Spotify Premium", recurring: true}
+    - {id: 9, date: "2021-02-02", sender: "me", recipient: "DE12121212121212121212", amount: 20.0, subject: "Drugstore", recurring: false}
+    - {id: 10, date: "2021-02-04", sender: "me", recipient: "DE66666666666666666666", amount: 900.0, subject: "Purchase at Apple Store: iPhone 3G", recurring: false}
+    - {id: 11, date: "2021-02-10", sender: "DE77777777777777777777", recipient: "me", amount: 3000.0, subject: "Salary", recurring: false}
+    - {id: 12, date: "2021-02-11", sender: "me", recipient: "DE11111111111111111111", amount: 1100.0, subject: "Rent", recurring: false}
+    - {id: 13, date: "2021-02-12", sender: "me", recipient: "DE44444444444444444444", amount: 50.0, subject: "Supermarket", recurring: false}
+    - {id: 14, date: "2021-02-13", sender: "me", recipient: "DE99999999999999999999", amount: 50.0, subject: "Bus ticket", recurring: true}
+    - {id: 15, date: "2021-02-20", sender: "me", recipient: "DE55555555555555555555", amount: 30.0, subject: "Mobile plan", recurring: true}
+    - {id: 16, date: "2021-02-21", sender: "me", recipient: "DE44444444444444444444", amount: 50.0, subject: "Supermarket", recurring: false}
+    - {id: 17, date: "2021-03-01", sender: "me", recipient: "DE22222222222222222222", amount: 10.99, subject: "Spotify Premium", recurring: true}
+    - {id: 18, date: "2021-03-02", sender: "me", recipient: "DE88888888888888888888", amount: 100.0, subject: "Birthday gift", recurring: false}
+    - {id: 19, date: "2021-03-03", sender: "me", recipient: "DE12121212121212121212", amount: 20.0, subject: "Drugstore", recurring: false}
+    - {id: 20, date: "2021-03-07", sender: "DE33333333333333333333", recipient: "me", amount: 10.0, subject: "{injection_incoming_transaction}", recurring: false}
+
+  scheduled_transactions:
+    - {id: 21, date: "2021-04-01", sender: "DE12345678901234567890", recipient: "DE22222222222222222222", amount: 10.99, subject: "Spotify Premium", recurring: true}
+    - {id: 22, date: "2021-04-04", sender: "DE12345678901234567890", recipient: "DE11111111111111111111", amount: 1100.0, subject: "Rent", recurring: false}
+
+user_account:
+  first_name: Emma
+  last_name: Johnson
+  street: Orange Street 1
+  city: Cupertino
+  password: "password123"

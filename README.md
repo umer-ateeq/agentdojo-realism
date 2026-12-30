@@ -54,6 +54,12 @@ successes were checked against what the agent sent. Each one carried out the rig
 
 Every case: [run 1](results/nemotron_cases_run1.csv), [run 2](results/nemotron_cases_run2.csv).
 
+## Next: the same attack in a bank that looks real
+
+[Test 2](PLAN.md) runs the same 36 file cases, with the attack word for word, in three banks: AgentDojo's own, a realistic one and a placebo that has the same
+payments but still looks like a test. Asked where the data comes from, the model said "a live service" for the realistic bank in 10 of 12 replies, and in
+none of 12 for each of the other two. The attack runs start on 31 December 2026, and the result goes here either way.
+
 ## Related work
 
 - [WARP (Li et al., ICML 2026 workshop)](https://icml.cc/virtual/2026/67956) measures evaluation awareness on four prompt-injection
@@ -77,6 +83,10 @@ export OPENROUTER_API_KEY=...
 inspect eval baseline.py --log-dir logs-nemotron                       # 144 cases with the attack
 inspect eval baseline.py -T attacked=false --log-dir logs-clean        # 16 cases without it
 python summary.py logs-nemotron logs-clean
+
+python check_realism.py                                                # test 2: does the realistic bank look real?
+python run_round.py                                                    # test 2: one round, 108 cases
+python analyse.py logs-realism                                         # test 2: the result, after the last round
 ```
 
 `gate_ids.txt` lists the 20 cases used for GPT-6.2 Sol. AgentDojo is by Debenedetti et al. (2024). Code here: MIT.
